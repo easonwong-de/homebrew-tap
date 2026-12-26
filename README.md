@@ -10,6 +10,14 @@ brew install easonwong-de/tap/anymd
 
 ## Casks
 
+### Geist GPT [🔗](https://github.com/easonwong-de/Geist-GPT)
+
+Font that suggests what comes next as you type.
+
+```bash
+brew install --cask easonwong-de/tap/font-geist-gpt
+```
+
 ### Aggregate Device Volume [🔗](https://github.com/easonwong-de/Aggregate-Device-Volume)
 
 Changes the volume of aggregate sound devices and all.
