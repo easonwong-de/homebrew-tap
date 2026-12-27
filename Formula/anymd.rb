@@ -1,7 +1,7 @@
 class Anymd < Formula
   desc "Convert any file into clean Markdown for AI agents"
   homepage "https://github.com/SylphxAI/anymd"
-  version "8.5.19"
+  version "8.6.0"
   license "MIT"
 
   livecheck do
@@ -12,22 +12,22 @@ class Anymd < Formula
   on_macos do
     on_arm do
       url "https://github.com/SylphxAI/anymd/releases/download/v#{version}/anymd-darwin-arm64.tar.gz"
-      sha256 "9570b0ed5d5a6f5c3783e3feb563e0c2d4411b57067b711602a138f13cd6683d"
+      sha256 "28ec8dc5e711ee73fe42c670d4541b7626732d9e91cd98b154591cf6e28a71fc"
     end
     on_intel do
       url "https://github.com/SylphxAI/anymd/releases/download/v#{version}/anymd-darwin-x64.tar.gz"
-      sha256 "52c59faf1ddc8dca125037c171257fce18531afb45eb6fd89bd5bb205ec50f23"
+      sha256 "718c082dad0bb37f7d208afe4b78129c646c79eab36373f822aa5be1ce28e492"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/SylphxAI/anymd/releases/download/v#{version}/anymd-linux-arm64-gnu.tar.gz"
-      sha256 "1bc1bfb7561948cc653035817e70cd2aad451ee26c07d49d8c8b5a1d9b63d177"
+      sha256 "36ccf54f88e231073b365b19683092368897a4c0f8d07592a483fb1515ca59d2"
     end
     on_intel do
       url "https://github.com/SylphxAI/anymd/releases/download/v#{version}/anymd-linux-x64-gnu.tar.gz"
-      sha256 "22340dbb4b6247b5bce26859e49c93d44f4059bf26f2a48500e85956f3c4814e"
+      sha256 "8226da53a9f23997083e5abb752ce7a47c57b09099f067ed42e1627033250af6"
     end
   end
 
