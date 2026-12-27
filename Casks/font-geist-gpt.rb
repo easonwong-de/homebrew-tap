@@ -1,6 +1,6 @@
 cask "font-geist-gpt" do
-  version "1.0.0"
-  sha256 "6d45c801d1cd278bc2c9f33f1f2c9be5734dc6eab1dc6cad1ad7afe076f2d856"
+  version "1.1.0"
+  sha256 "cab8e6feff9d952c7c3d106853025914530983d7c20e8e267134c448e755e493"
 
   url "https://github.com/easonwong-de/Geist-GPT/releases/download/v#{version}/GeistGPT-Regular.ttf"
   name "Geist GPT"
